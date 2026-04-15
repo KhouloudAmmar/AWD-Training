@@ -8,6 +8,7 @@
         <outputRelativeToContentRoot value="true" />
         <module name="notification" />
         <module name="config-server" />
+        <module name="discover" />
         <module name="eureka" />
         <module name="candidat" />
         <module name="Job" />
@@ -26,6 +27,7 @@
       <module name="candidat" options="-parameters" />
       <module name="condidature" options="-parameters" />
       <module name="config-server" options="-parameters" />
+      <module name="discover" options="-parameters" />
       <module name="eureka" options="-parameters" />
       <module name="gateway" options="-parameters" />
       <module name="meeting" options="-parameters" />
